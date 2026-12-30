@@ -19,7 +19,7 @@
     },
     "devDependencies": {
         "gulp": "^4.0.2",
-        "html-minifier": "^4.0.0",
+        "html-minifier": "^5.6.4",
         "htmlmin": "0.0.7",
         "lodash": "^4.17.15",
         "mocha": "^6.2.0"
